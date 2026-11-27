@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 0.0,
+          "height": 3.5,
+          "width": 2.2
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -178,6 +178,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -189,6 +190,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -200,6 +202,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -538,8 +541,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -671,7 +674,7 @@
         "uuid": "b27bef7b-72d9-475e-9417-80b6d20be6a1"
       }
     ],
-    "used_designators": "J11-12,#PWR3-5,#PWR29,#PWR66-71",
+    "used_designators": "#FLG5,#PWR23,#PWR25,#PWR73-74,#PWR77-92,C2-3,C5,C8,C37-41,H1-4,IC1,J15,R47-57,U7-9",
     "variants": []
   },
   "sheets": [
@@ -722,6 +725,14 @@
     [
       "70ad3c08-53df-4c1e-99da-9438761bc2ab",
       "solenoid_valve_circuit5"
+    ],
+    [
+      "f0771cac-8f8c-4e9f-abea-5e472288ad8b",
+      "RF_module"
+    ],
+    [
+      "e043473a-ac80-453d-98e3-4e384abd9677",
+      "Memory"
     ]
   ],
   "text_variables": {},
