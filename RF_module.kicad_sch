@@ -2210,16 +2210,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 91.44) (xy 128.27 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3afdb2cd-e088-4d31-b7db-a8ac27c376da")
-	)
-	(wire
-		(pts
 			(xy 222.25 80.01) (xy 222.25 77.47)
 		)
 		(stroke
@@ -2440,6 +2430,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 90.17) (xy 128.27 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9765c69-8fbb-4edc-ae71-5158eb179470")
+	)
+	(wire
+		(pts
 			(xy 96.52 93.98) (xy 88.9 93.98)
 		)
 		(stroke
@@ -2592,7 +2592,7 @@
 			)
 		)
 	)
-	(global_label "SCK"
+	(global_label "Memory_SCK"
 		(shape input)
 		(at 119.38 93.98 0)
 		(fields_autoplaced yes)
@@ -2604,7 +2604,7 @@
 		)
 		(uuid "2f107a04-3412-4e4c-9df1-be95231c74f8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 126.1147 93.98 0)
+			(at 134.2184 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2784,7 +2784,7 @@
 			)
 		)
 	)
-	(global_label "MOSI"
+	(global_label "Memory_MOSI"
 		(shape input)
 		(at 119.38 99.06 0)
 		(fields_autoplaced yes)
@@ -2796,7 +2796,7 @@
 		)
 		(uuid "b00a7812-7854-49cf-9df3-97aa67d8efff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 126.9614 99.06 0)
+			(at 135.0651 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2808,7 +2808,7 @@
 			)
 		)
 	)
-	(global_label "MISO"
+	(global_label "Memory_MISO"
 		(shape input)
 		(at 119.38 101.6 0)
 		(fields_autoplaced yes)
@@ -2820,7 +2820,7 @@
 		)
 		(uuid "dd026a51-f017-4944-9213-cd7d31952b8d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 126.9614 101.6 0)
+			(at 135.0651 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3361,7 +3361,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 128.27 92.71 0)
+		(at 128.27 90.17 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3371,7 +3371,7 @@
 		(dnp no)
 		(uuid "6d588ff2-4a5e-4303-a7d5-efa363d5bdc9")
 		(property "Reference" "#PWR078"
-			(at 128.27 99.06 0)
+			(at 128.27 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3382,7 +3382,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 130.81 92.71 0)
+			(at 125.73 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3392,7 +3392,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 92.71 0)
+			(at 128.27 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3403,7 +3403,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 92.71 0)
+			(at 128.27 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3414,7 +3414,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 128.27 92.71 0)
+			(at 128.27 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
