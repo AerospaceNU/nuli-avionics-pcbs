@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 0.349905,
-          "width": 0.349905
+          "drill": 0.2032,
+          "height": 0.499999,
+          "width": 0.499999
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -81,7 +81,28 @@
           "width": 0.199136
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|252564764|99155000|78e60819-b405-4605-ba56-52e0bbba24c6|8122931b-933e-4f88-98f6-f881d84b7197",
+          "3D model shows that hey have appropriate distance and aren't close to overlapping"
+        ],
+        [
+          "malformed_courtyard|224975803|172485442|cffd1f4f-a013-4942-8ea1-ade80480f149|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "malformed_courtyard|224988875|172336013|cffd1f4f-a013-4942-8ea1-ade80480f149|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "malformed_courtyard|227590926|182752434|cffd1f4f-a013-4942-8ea1-ade80480f149|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "malformed_courtyard|231962239|172946102|cffd1f4f-a013-4942-8ea1-ade80480f149|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
