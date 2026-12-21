@@ -3080,6 +3080,32 @@
 		)
 		(uuid "fc5b089e-a8b7-4139-b80c-98e7da046141")
 	)
+	(label "USB_C-"
+		(at 67.31 44.45 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+				(thickness 0.127)
+				(bold yes)
+				(color 255 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "56d71bab-d90a-42d9-9f85-2f5ebd514155")
+	)
+	(label "USB_C+"
+		(at 67.31 46.99 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+				(thickness 0.127)
+				(bold yes)
+				(color 255 0 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ce972aa-43b2-4e2f-8895-54d7a6a52645")
+	)
 	(global_label "Thermocouple_Cold"
 		(shape input)
 		(at 176.53 67.31 0)
