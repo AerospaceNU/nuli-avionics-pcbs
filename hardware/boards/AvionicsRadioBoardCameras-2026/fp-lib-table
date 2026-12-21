@@ -2,4 +2,5 @@
   (version 7)
   (lib (name "ABS07-32.768KHZ-T")(type "KiCad")(uri "${KIPRJMOD}/libs/ABS07-32.768KHZ-T")(options "")(descr ""))
   (lib (name "easyeda2kicad")(type "KiCad")(uri "${KIPRJMOD}/libs/easyeda2kicad/easyeda2kicad.pretty")(options "")(descr ""))
+  (lib (name "RadioBoard")(type "KiCad")(uri "${KIPRJMOD}/libs/RadioBoard.pretty")(options "")(descr ""))
 )

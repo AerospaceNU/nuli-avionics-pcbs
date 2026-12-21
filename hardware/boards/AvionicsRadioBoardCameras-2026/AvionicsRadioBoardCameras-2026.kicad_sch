@@ -151,7 +151,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
 					(name ""
@@ -169,7 +169,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 0 180)
 					(length 2.54)
 					(name ""
@@ -237,7 +237,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 0 270)
 					(length 2.54)
 					(name ""
@@ -255,7 +255,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 -7.62 90)
 					(length 2.54)
 					(name ""
@@ -3855,6 +3855,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:USBLC6-2SC6"
 			(pin_names
 				(hide yes)
@@ -5841,7 +5940,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -11.43 11.43 0)
 					(length 2.54)
 					(name "VCC"
@@ -5859,7 +5958,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -11.43 8.89 0)
 					(length 2.54)
 					(name "GND"
@@ -5877,7 +5976,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -11.43 6.35 0)
 					(length 2.54)
 					(name "NRST"
@@ -5931,7 +6030,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -11.43 -1.27 0)
 					(length 2.54)
 					(name "ANT"
@@ -5949,7 +6048,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -11.43 -3.81 0)
 					(length 2.54)
 					(name "GND"
@@ -5985,7 +6084,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -11.43 -8.89 0)
 					(length 2.54)
 					(name "TXEN"
@@ -6003,7 +6102,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -11.43 -11.43 0)
 					(length 2.54)
 					(name "RXEN"
@@ -6021,7 +6120,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 11.43 -11.43 180)
 					(length 2.54)
 					(name "BUSY"
@@ -6039,7 +6138,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 11.43 -8.89 180)
 					(length 2.54)
 					(name "MISO"
@@ -6057,7 +6156,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 11.43 -6.35 180)
 					(length 2.54)
 					(name "MOSI"
@@ -6075,7 +6174,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 11.43 -3.81 180)
 					(length 2.54)
 					(name "NSS"
@@ -6093,7 +6192,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 11.43 -1.27 180)
 					(length 2.54)
 					(name "SCK"
@@ -6111,7 +6210,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 11.43 1.27 180)
 					(length 2.54)
 					(name "GND"
@@ -6147,7 +6246,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 11.43 6.35 180)
 					(length 2.54)
 					(name "DIO3"
@@ -6165,7 +6264,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 11.43 8.89 180)
 					(length 2.54)
 					(name "DIO2"
@@ -6183,7 +6282,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 11.43 11.43 180)
 					(length 2.54)
 					(name "DIO1"
@@ -8113,6 +8212,16 @@
 			(type default)
 		)
 		(uuid "5aeefa46-3f58-47ee-9891-4664b560e357")
+	)
+	(wire
+		(pts
+			(xy 204.47 21.59) (xy 207.01 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c0c8d79-4aef-472b-aa51-881e47251250")
 	)
 	(wire
 		(pts
@@ -10168,7 +10277,7 @@
 			(uuid "d3ac8a5d-28b6-47bc-9d02-b1ddfc253a86")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "J6")
 					(unit 1)
@@ -10258,7 +10367,7 @@
 			(uuid "b00d5165-b25c-41de-9a0e-98861d0f8317")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "D9")
 					(unit 1)
@@ -10339,7 +10448,7 @@
 			(uuid "642f548b-9050-49fc-a8c7-a1a2172243e3")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "Y1")
 					(unit 1)
@@ -10421,7 +10530,7 @@
 			(uuid "63b47b0a-fb3c-4286-a688-d6ac1d7aab00")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "SW3")
 					(unit 1)
@@ -10500,7 +10609,7 @@
 			(uuid "2272c66b-7c0b-4244-8a12-3d3a5120ab7a")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R1")
 					(unit 1)
@@ -10580,7 +10689,7 @@
 			(uuid "dddcb81f-84c7-444a-b74d-4939d0392253")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R3")
 					(unit 1)
@@ -10659,7 +10768,7 @@
 			(uuid "526ac4ee-176e-47de-8a5a-66caaba0310f")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR04")
 					(unit 1)
@@ -10738,7 +10847,7 @@
 			(uuid "4851961e-4e92-4bc5-a170-de97db219756")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C2")
 					(unit 1)
@@ -10817,7 +10926,7 @@
 			(uuid "44f1dfe5-e0c6-45b3-b996-7ff425071c7e")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR012")
 					(unit 1)
@@ -10896,7 +11005,7 @@
 			(uuid "55dcef78-eb56-4d79-a0d2-25b72a7e8afe")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR043")
 					(unit 1)
@@ -10975,7 +11084,7 @@
 			(uuid "ac7b838a-7c35-4700-8ff2-b0f2d67e41f2")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C12")
 					(unit 1)
@@ -11073,7 +11182,7 @@
 			(uuid "c62e81ab-0458-496d-9433-d3f36b8ec298")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "J1")
 					(unit 1)
@@ -11153,7 +11262,7 @@
 			(uuid "b908e05c-639f-4522-ad1f-4510be22334a")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "D3")
 					(unit 1)
@@ -11231,7 +11340,7 @@
 			(uuid "b71513c9-a9b5-4b20-8145-a7e9f4c896a4")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR052")
 					(unit 1)
@@ -11310,7 +11419,7 @@
 			(uuid "b943f0b3-62fc-4cb7-90e8-87212eb29678")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R11")
 					(unit 1)
@@ -11389,7 +11498,7 @@
 			(uuid "2a997b01-7fd5-4d38-b0b6-b2887ef97225")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR07")
 					(unit 1)
@@ -11468,7 +11577,7 @@
 			(uuid "33b301bf-2cbe-4e13-8a84-c7cca94bc7c7")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR010")
 					(unit 1)
@@ -11547,7 +11656,7 @@
 			(uuid "613968a6-bcc0-44b1-9d20-e847b590099a")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C21")
 					(unit 1)
@@ -11627,7 +11736,7 @@
 			(uuid "f6c36911-1ac9-4747-b366-43074f16e10f")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R9")
 					(unit 1)
@@ -11726,7 +11835,7 @@
 			(uuid "375dac1c-89a0-4064-9140-d0f2cb6488f7")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "U5")
 					(unit 1)
@@ -11806,7 +11915,7 @@
 			(uuid "f7e809d6-14f1-4d8d-885b-3e8392109702")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R18")
 					(unit 1)
@@ -11888,7 +11997,7 @@
 			(uuid "93ef8472-969e-4b7a-b264-d6f950c41a69")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R17")
 					(unit 1)
@@ -11967,7 +12076,7 @@
 			(uuid "9c740004-e1bd-4296-9907-9e814fab38a7")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR032")
 					(unit 1)
@@ -12046,7 +12155,7 @@
 			(uuid "13968586-d6c8-4c7e-ac3e-3bedd143a5cf")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR028")
 					(unit 1)
@@ -12126,7 +12235,7 @@
 			(uuid "193950dc-bb0b-4a9f-8449-4d55c0a1a54a")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R6")
 					(unit 1)
@@ -12206,7 +12315,7 @@
 			(uuid "31484ae1-16f9-405d-b9e5-a23bedb72911")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR017")
 					(unit 1)
@@ -12285,7 +12394,7 @@
 			(uuid "c3d7dcf0-071f-4754-b591-34289a126792")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR027")
 					(unit 1)
@@ -12363,7 +12472,7 @@
 			(uuid "a36cd475-fa48-4eea-8535-f7236731a964")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR020")
 					(unit 1)
@@ -12442,7 +12551,7 @@
 			(uuid "b380e529-54c4-4f3d-9313-76cf619f4e16")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C17")
 					(unit 1)
@@ -12521,7 +12630,7 @@
 			(uuid "5e8622c3-1d7b-4a1a-a863-29a062016139")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR033")
 					(unit 1)
@@ -12600,7 +12709,7 @@
 			(uuid "7580dc55-7b0f-4528-985e-c6cadc07f8d7")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C11")
 					(unit 1)
@@ -12679,7 +12788,7 @@
 			(uuid "322d5f83-e5c2-4217-a3b3-c600efb5bcd2")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR08")
 					(unit 1)
@@ -12759,7 +12868,7 @@
 			(uuid "a3bbcd87-b5f0-4cb1-b4a0-57a64c1c734f")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR013")
 					(unit 1)
@@ -12838,7 +12947,7 @@
 			(uuid "146b0582-b84a-4059-ac38-61673c4202d8")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "D1")
 					(unit 1)
@@ -13061,7 +13170,7 @@
 			(uuid "97e7d181-b8e6-4ab2-9382-50c17d783ac3")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "U1")
 					(unit 1)
@@ -13139,89 +13248,9 @@
 			(uuid "51c09adc-70e7-4f59-9f6e-f0af305fd5ff")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 146.05 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3e55a235-b716-418b-978a-f2732833463a")
-		(property "Reference" "#PWR058"
-			(at 146.05 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 146.0499 48.26 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 146.05 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 146.05 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 146.05 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "67e40394-35f9-46a9-b6de-c2d169c0df78")
-		)
-		(instances
-			(project "Avionics Radio Board 2026"
-				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
-					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -13305,7 +13334,7 @@
 			(uuid "a90dd75c-67ca-49d5-bce2-156574dd2958")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "Q4")
 					(unit 1)
@@ -13383,7 +13412,7 @@
 			(uuid "5337d54b-751c-494a-8d1a-7c3102a27054")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR06")
 					(unit 1)
@@ -13462,7 +13491,7 @@
 			(uuid "e8168fac-b899-49d0-a8de-7aeab0d7f19e")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C19")
 					(unit 1)
@@ -13540,7 +13569,7 @@
 			(uuid "21d1a00d-5751-4cf1-9715-70c617c93fe9")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR050")
 					(unit 1)
@@ -13620,7 +13649,7 @@
 			(uuid "4382c051-bc4e-4b11-8709-00d3ef467a42")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R2")
 					(unit 1)
@@ -13699,7 +13728,7 @@
 			(uuid "f13b6c8c-72b0-4aa4-9c73-92d126aa27ef")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR026")
 					(unit 1)
@@ -13777,7 +13806,7 @@
 			(uuid "2bc2fe42-1b57-4f91-ab5a-92f4e129d3ef")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR049")
 					(unit 1)
@@ -13856,7 +13885,7 @@
 			(uuid "c014c1f5-178a-4604-ba4b-50ccfc00efab")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR035")
 					(unit 1)
@@ -13938,7 +13967,7 @@
 			(uuid "f142db32-1a70-4787-8d08-a3fdc67bfdce")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R5")
 					(unit 1)
@@ -14020,7 +14049,7 @@
 			(uuid "4465dbd0-a114-4754-82d2-9eb33f685fde")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R20")
 					(unit 1)
@@ -14102,7 +14131,7 @@
 			(uuid "0fdfb8a3-65a3-4acf-b1e7-8609404c1d97")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "L1")
 					(unit 1)
@@ -14182,7 +14211,7 @@
 			(uuid "a19abeb5-5153-4900-96a7-77a8d25f3f0f")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR014")
 					(unit 1)
@@ -14263,7 +14292,7 @@
 			(uuid "30b7a8b8-3536-451e-a966-595cebdbfd3c")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C9")
 					(unit 1)
@@ -14342,7 +14371,7 @@
 			(uuid "818ac266-fd93-41b8-aef1-0814c9443bb3")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R12")
 					(unit 1)
@@ -14422,7 +14451,7 @@
 			(uuid "de64b8c3-adfc-4ccd-beee-2f7c1d627b6a")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR039")
 					(unit 1)
@@ -14500,7 +14529,7 @@
 			(uuid "b74bc297-660a-4cc7-9f81-f8aa9b1b1805")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#FLG02")
 					(unit 1)
@@ -14667,7 +14696,7 @@
 			(uuid "178ddbc3-3709-4d3d-a7fd-a5dd672c710f")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "U6")
 					(unit 1)
@@ -14709,7 +14738,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal"
+		(property "Footprint" "RadioBoard:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal"
 			(at 251.46 20.32 0)
 			(hide yes)
 			(show_name no)
@@ -14749,7 +14778,7 @@
 			(uuid "d07301d8-e158-4e8b-865a-52496e577d59")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "J2")
 					(unit 1)
@@ -14831,7 +14860,7 @@
 			(uuid "16fe3445-68e4-4673-905b-f91bed0942c4")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "SW1")
 					(unit 1)
@@ -14924,7 +14953,7 @@
 			(uuid "df1ec7b3-0aaa-422d-8ad2-d2bea34a158c")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "U2")
 					(unit 1)
@@ -15004,7 +15033,7 @@
 			(uuid "d175b4a9-3792-457f-a677-c633bfbbd6ca")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R19")
 					(unit 1)
@@ -15083,7 +15112,7 @@
 			(uuid "f4548d16-df7c-41aa-b441-1b176de3664c")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR042")
 					(unit 1)
@@ -15165,7 +15194,7 @@
 			(uuid "e348fda5-95f9-4ebc-804e-442346b91524")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "L3")
 					(unit 1)
@@ -15244,7 +15273,7 @@
 			(uuid "b85cc321-832b-4eb6-90fe-d00075f2aeca")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C14")
 					(unit 1)
@@ -15324,7 +15353,7 @@
 			(uuid "cbafd35b-55d5-4476-bd79-554b1232ab06")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR023")
 					(unit 1)
@@ -15403,7 +15432,7 @@
 			(uuid "7fd52893-e326-4de4-8f49-7d018be7c897")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR051")
 					(unit 1)
@@ -15489,7 +15518,7 @@
 			(uuid "0eb819c0-999a-46d5-9f8a-4cab3e793b83")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "Q3")
 					(unit 1)
@@ -15569,7 +15598,7 @@
 			(uuid "7491e0ef-d18e-4ad3-a255-efe00d72195c")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "J5")
 					(unit 1)
@@ -15648,7 +15677,7 @@
 			(uuid "5e67c621-1a9e-4767-881a-712c5e73f579")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR036")
 					(unit 1)
@@ -15728,7 +15757,7 @@
 			(uuid "a3c78515-fdbc-4abf-9762-275cfd3fc3c3")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR054")
 					(unit 1)
@@ -15807,7 +15836,7 @@
 			(uuid "5f384b7b-9dff-4c9c-aebd-e050bd497028")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR056")
 					(unit 1)
@@ -15886,7 +15915,7 @@
 			(uuid "e92cacec-4dd4-4fff-a392-8933c3503788")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR02")
 					(unit 1)
@@ -15966,7 +15995,7 @@
 			(uuid "03458b86-7278-472c-af58-20a5ade795a0")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R15")
 					(unit 1)
@@ -16045,7 +16074,7 @@
 			(uuid "271d8c73-f480-43c3-aef7-6598db0a25bf")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR048")
 					(unit 1)
@@ -16123,7 +16152,7 @@
 			(uuid "db70d0d8-f566-4340-89d3-d5e1da567575")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR055")
 					(unit 1)
@@ -16203,7 +16232,7 @@
 			(uuid "52965170-5dce-448f-bfd4-9eb8265216e9")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR015")
 					(unit 1)
@@ -16285,7 +16314,7 @@
 			(uuid "8afb952c-df31-4012-99dd-3f4805402f01")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R7")
 					(unit 1)
@@ -16364,7 +16393,7 @@
 			(uuid "feffd89a-3f33-4740-a855-66c9a7c4acab")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR044")
 					(unit 1)
@@ -16443,7 +16472,7 @@
 			(uuid "1b493352-f9e6-49d9-8142-0767e80c808d")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "D5")
 					(unit 1)
@@ -16522,7 +16551,7 @@
 			(uuid "b8af21f9-1f4c-4526-a2dc-46750174a8c4")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR031")
 					(unit 1)
@@ -16601,7 +16630,7 @@
 			(uuid "d53133dd-ba1c-488b-92d4-ba7535ac01c2")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR029")
 					(unit 1)
@@ -16683,7 +16712,7 @@
 			(uuid "3d7be6d2-bbb2-4744-9928-15a211ec2d18")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R10")
 					(unit 1)
@@ -16761,7 +16790,7 @@
 			(uuid "cc6a93d7-980c-4ebb-994a-a265eb42e869")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#FLG04")
 					(unit 1)
@@ -16840,7 +16869,7 @@
 			(uuid "65e897e9-261b-455a-9730-40dbfb6c639e")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "D2")
 					(unit 1)
@@ -16919,7 +16948,7 @@
 			(uuid "560f8e38-1632-4c1f-8e93-301343c39c24")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C22")
 					(unit 1)
@@ -17001,7 +17030,7 @@
 			(uuid "fc6e01ef-cc55-4341-9801-fdeeea3d7248")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C6")
 					(unit 1)
@@ -17082,9 +17111,85 @@
 			(uuid "b4f69290-8029-4bb9-ad55-06b437be35e9")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 16.51 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9af779b9-d70f-405c-b23d-d51af0fd8168")
+		(property "Reference" "H1"
+			(at 19.05 128.2699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 19.05 130.8099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.5mm"
+			(at 16.51 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 16.51 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 16.51 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "AvionicsRadioBoardCameras-2026"
+				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -17174,7 +17279,7 @@
 			(uuid "7f464085-36ca-43ad-81ea-cacbc6fe1edf")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "Q5")
 					(unit 1)
@@ -17253,7 +17358,7 @@
 			(uuid "73d7f4f8-5ed7-4c73-9fbf-dac5f12383e5")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C13")
 					(unit 1)
@@ -17332,7 +17437,7 @@
 			(uuid "84f0bb9d-58df-45fa-b250-e925af4587e9")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R13")
 					(unit 1)
@@ -17411,7 +17516,7 @@
 			(uuid "7bc8a988-ecf1-4478-bf6b-9148d60d955b")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR03")
 					(unit 1)
@@ -17491,9 +17596,85 @@
 			(uuid "306690ce-88bf-40fd-b2aa-888878120064")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 17.78 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a82001b5-4986-4d27-a5a8-a3bb81c54be8")
+		(property "Reference" "H2"
+			(at 20.32 133.3499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 20.32 135.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.5mm"
+			(at 17.78 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 17.78 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "AvionicsRadioBoardCameras-2026"
+				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -17570,7 +17751,7 @@
 			(uuid "a8839478-aa74-4f58-a053-207fea3e2906")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR046")
 					(unit 1)
@@ -17650,7 +17831,7 @@
 			(uuid "5ec81401-073a-4457-92e5-eb28714db8db")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR011")
 					(unit 1)
@@ -17729,7 +17910,7 @@
 			(uuid "08a89d03-1f4a-4827-9ba4-7c91fc56f691")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR045")
 					(unit 1)
@@ -17810,7 +17991,7 @@
 			(uuid "e197a0bc-4d67-46b5-93ec-b9441ae06858")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C8")
 					(unit 1)
@@ -17889,7 +18070,7 @@
 			(uuid "95267e36-a618-4b13-b7cb-c6761f36daab")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR025")
 					(unit 1)
@@ -17931,7 +18112,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal"
+		(property "Footprint" "RadioBoard:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal"
 			(at 205.74 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -17971,7 +18152,7 @@
 			(uuid "9c681f9b-aafe-4da2-9395-1ac2f2dc40b6")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "J4")
 					(unit 1)
@@ -18050,7 +18231,7 @@
 			(uuid "16dc510f-9927-40e6-9370-4b4e67b4c12b")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR01")
 					(unit 1)
@@ -18129,7 +18310,7 @@
 			(uuid "fe95fff0-29d0-474d-89da-cd9392976f07")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "L2")
 					(unit 1)
@@ -18210,7 +18391,7 @@
 			(uuid "5911f6f7-db97-4b4c-b493-99f5e5285a8c")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R14")
 					(unit 1)
@@ -18288,7 +18469,7 @@
 			(uuid "92981322-5062-4c35-aaea-02ee41a64035")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR021")
 					(unit 1)
@@ -18367,7 +18548,7 @@
 			(uuid "70bd18dc-5593-4ae7-9421-e61bd5e48e48")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR053")
 					(unit 1)
@@ -18446,7 +18627,7 @@
 			(uuid "358be571-3494-4d43-93da-00839ba3f706")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C10")
 					(unit 1)
@@ -18526,7 +18707,7 @@
 			(uuid "89472438-d1cb-41d5-8349-5e83bfd2d229")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R8")
 					(unit 1)
@@ -18568,7 +18749,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal"
+		(property "Footprint" "RadioBoard:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal"
 			(at 205.74 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -18608,9 +18789,85 @@
 			(uuid "2c5baf98-3392-4183-ba37-f8db72ef8e4f")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 17.78 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c473028f-0524-4736-b8af-3ed9cdb9b062")
+		(property "Reference" "H4"
+			(at 20.32 146.0499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 20.32 148.5899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.5mm"
+			(at 17.78 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 17.78 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "AvionicsRadioBoardCameras-2026"
+				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -18687,7 +18944,7 @@
 			(uuid "895c1eae-6a39-48e3-8e56-9df1c8702123")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C16")
 					(unit 1)
@@ -18766,9 +19023,85 @@
 			(uuid "597d052d-064d-4f29-93ed-0eeb937a8a4e")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 17.78 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c94b7aeb-95eb-4280-8d0f-ad292383648c")
+		(property "Reference" "H3"
+			(at 20.32 139.6999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 20.32 142.2399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.5mm"
+			(at 17.78 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 17.78 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "AvionicsRadioBoardCameras-2026"
+				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -18845,7 +19178,7 @@
 			(uuid "4d039222-8c7c-4cd3-a393-e6f70c01158c")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR034")
 					(unit 1)
@@ -18925,7 +19258,7 @@
 			(uuid "66ef0858-0f74-42bc-8822-5944aa91b4a7")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR024")
 					(unit 1)
@@ -19006,7 +19339,7 @@
 			(uuid "a6204ae4-6047-4184-9f07-eb22e27fb2c8")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C5")
 					(unit 1)
@@ -19086,7 +19419,7 @@
 			(uuid "e91365a9-0409-4c2c-82cd-45627d95f59a")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR019")
 					(unit 1)
@@ -19178,7 +19511,7 @@
 			(uuid "fd795ffe-f24d-4f90-b535-266479d8aef6")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "Q2")
 					(unit 1)
@@ -19257,7 +19590,7 @@
 			(uuid "76788f81-4862-4bd5-a6f9-021f8d335d66")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR037")
 					(unit 1)
@@ -19336,7 +19669,7 @@
 			(uuid "9de62095-1c1b-449e-b15e-87c3b61f6e7d")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C1")
 					(unit 1)
@@ -19414,7 +19747,7 @@
 			(uuid "d07b0a45-b5a0-4a1e-afbf-20c1d381bc81")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR041")
 					(unit 1)
@@ -19506,7 +19839,7 @@
 			(uuid "8e8e22bd-e7e0-4e91-be39-9d716b2d4504")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "Q1")
 					(unit 1)
@@ -19585,7 +19918,7 @@
 			(uuid "d5a74700-e183-4e20-98c7-7e097acff95e")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR030")
 					(unit 1)
@@ -19665,7 +19998,7 @@
 			(uuid "fdf6f217-e167-4b25-921f-726959fec400")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R4")
 					(unit 1)
@@ -19746,7 +20079,7 @@
 			(uuid "0eb35e65-b54f-4ae9-b41c-8e21a30d0e9e")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C4")
 					(unit 1)
@@ -19826,7 +20159,7 @@
 			(uuid "243e0587-7b85-4c15-b3fe-b877bfdc1011")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "D4")
 					(unit 1)
@@ -19905,7 +20238,7 @@
 			(uuid "f6518b65-59a4-4d0a-8557-caa50f2c2f03")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR09")
 					(unit 1)
@@ -19985,7 +20318,7 @@
 			(uuid "1d860933-62b9-44b4-9272-b2f0bfca81cf")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR040")
 					(unit 1)
@@ -20064,7 +20397,7 @@
 			(uuid "d89f8c9c-5091-4f89-9e35-4d278f109f29")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C7")
 					(unit 1)
@@ -20144,7 +20477,7 @@
 			(uuid "e3a71381-7c1e-4f0f-ab47-921391d0a853")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR018")
 					(unit 1)
@@ -20223,7 +20556,7 @@
 			(uuid "3b48eb83-05fe-420b-8a61-f5f4d70c4ac6")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#FLG01")
 					(unit 1)
@@ -20302,7 +20635,7 @@
 			(uuid "b035e25c-82d2-458b-b424-ba33a06a8525")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR057")
 					(unit 1)
@@ -20382,7 +20715,7 @@
 			(uuid "7123bf3f-3559-43ba-865b-bb7319899301")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "F1")
 					(unit 1)
@@ -20473,7 +20806,7 @@
 			(uuid "665cbba6-f5c8-4d82-864c-161475c38b50")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "D8")
 					(unit 1)
@@ -20513,7 +20846,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "RadioBoard:SOT-23-5"
 			(at 140.97 88.265 0)
 			(hide yes)
 			(show_name no)
@@ -20562,7 +20895,7 @@
 			(uuid "d7e1558c-cc40-46da-91d6-f02e9bca7514")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "U4")
 					(unit 1)
@@ -20642,7 +20975,7 @@
 			(uuid "650902c5-5a11-4de8-91db-02c391494d16")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR022")
 					(unit 1)
@@ -20721,7 +21054,7 @@
 			(uuid "d0b31d28-87c3-4379-9ffb-f43177a9cc37")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR047")
 					(unit 1)
@@ -20814,7 +21147,7 @@
 			(uuid "9e799da2-4e21-4fc3-a039-0484e817b25f")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "Q6")
 					(unit 1)
@@ -20891,7 +21224,7 @@
 			(uuid "ffcaeb54-6f40-4c36-9d0c-e64518d0a717")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#FLG03")
 					(unit 1)
@@ -20970,7 +21303,7 @@
 			(uuid "deeb7086-b613-40a3-9315-016cea4e3a3a")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "C15")
 					(unit 1)
@@ -21050,7 +21383,7 @@
 			(uuid "dfa158fe-d67c-4195-8b59-e4f7ab0b246b")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "R16")
 					(unit 1)
@@ -21130,7 +21463,7 @@
 			(uuid "0b8bf0b1-d15d-415e-b1a0-42a2b993ca5a")
 		)
 		(instances
-			(project "Avionics Radio Board 2026"
+			(project "AvionicsRadioBoardCameras-2026"
 				(path "/c727a108-3db5-4bbd-a3ba-6b3e5ce833c0"
 					(reference "#PWR016")
 					(unit 1)
