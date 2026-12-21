@@ -87,15 +87,7 @@
           "3D model shows that hey have appropriate distance and aren't close to overlapping"
         ],
         [
-          "malformed_courtyard|224975803|172485442|cffd1f4f-a013-4942-8ea1-ade80480f149|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
           "malformed_courtyard|224988875|172336013|cffd1f4f-a013-4942-8ea1-ade80480f149|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "malformed_courtyard|227590926|182752434|cffd1f4f-a013-4942-8ea1-ade80480f149|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
@@ -181,8 +173,8 @@
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
-        "min_silk_clearance": 0.15,
-        "min_text_height": 1.0,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.8,
         "min_text_thickness": 0.153,
         "min_through_hole_diameter": 0.2,
         "min_track_width": 0.09,
