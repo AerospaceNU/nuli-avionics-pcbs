@@ -8,7 +8,7 @@ SaiCharan Challapalli
 
 ## Status
 
-**Not finished.** The four-layer PCB is partially routed. Connections and design checks remain open. Do not fabricate this revision.
+**The four-layer PCB layout is complete and needs review before fabrication.**
 
 ## Description
 
@@ -34,17 +34,9 @@ SaiCharan Challapalli
 - Power net class trace/space: 1.0 mm / 0.2 mm
 - Manufacturer: not chosen yet
 
-## Known Issues
+## Layout Review
 
-KiCad 10.0.8 checks on the unfinished layout found the following issues.
-
-- Routing is incomplete with 149 unconnected items.
-- R7, Y1 and J6 have pads too close to the board edge.
-- J6: the schematic symbol's shield pin SH (GND) has no matching pad, and its two mounting PTH pads have no annular ring.
-- Power symbol #PWR058 has an unconnected pin.
-- Y1 references the symbol library `2026-09-30_03-19-14`, which is missing from the project library table.
-- ERC: 16 pin-type warnings (Unspecified pins on the crystal and the E22 module connected to Passive/Bidirectional pins).
-- DRC: silkscreen overlaps and silkscreen clipped by the board edge.
+Please check the power and ground planes, antenna routing, and connector clearances. Run KiCad's electrical and design rule checks and confirm that the PCB matches the schematic.
 
 ## Revision History
 
