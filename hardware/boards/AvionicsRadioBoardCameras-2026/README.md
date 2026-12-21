@@ -43,3 +43,4 @@ Please check the power and ground planes, antenna routing, and connector clearan
 | Version | Date | Changes |
 |---|---|---|
 | v1.0.0 | 2026-11-05 | Added to this repo (in development, unrouted) |
+| v2.0.0 | 2026-12-21 | Completed the four-layer PCB layout and routing. Review pending before fabrication. |
